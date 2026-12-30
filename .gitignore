@@ -79,6 +79,7 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+/notebook/mongoDB_demo.ipynb
 
 # IPython
 profile_default/
