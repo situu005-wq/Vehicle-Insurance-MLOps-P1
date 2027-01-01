@@ -80,7 +80,7 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 /notebook/mongoDB_demo.ipynb
-
+crashcourse.txt
 # IPython
 profile_default/
 ipython_config.py
